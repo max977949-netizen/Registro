@@ -1,0 +1,33 @@
+body{
+  background-color: #414248;
+}
+h2{
+  color: #17E0A7;
+}
+img {
+  width: 280px;
+  height: auto;
+  border-radius: 12px;
+  margin: 20px;
+  border: 3px solid #00ff66; /* Un borde verde neón que va genial con la robótica */
+  box-shadow: 0 0 15px rgba(0, 255, 102, 0.4); /* Hace que la imagen brille */
+}
+input{
+  width: 200px;
+  height: 40px;
+  border-radius: 10px;
+}
+button{
+  width: 150px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: #17E0A7;
+}
+#texto{
+  color: #06FFB9;
+  border-color: #06FFB9;
+}
+#texto2{
+  color: #06FFB9;
+  border-color: #06FFB9;
+}
